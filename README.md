@@ -1,4 +1,68 @@
-# Gender Bias in Language Processing 
+# GSoC 2019 Bias Detection Toolkit
+
+Framework for generating adversarial examples to detect gender bias in NLP models.
+
+---
+
+## 🚀 Overview
+
+This project provides a framework to test NLP models for gender bias by generating adversarial text examples using word embeddings and language modeling.
+
+The system modifies gender-related words (man → woman, father → mother) and checks how model predictions change.
+
+---
+
+## 🛠️ Tech Stack
+
+- Python
+- Word Embeddings (GloVe)
+- TensorFlow Language Model
+- Genetic Algorithms
+
+---
+
+## 📦 Installation
+
+### Prerequisites
+- Python 3.7+
+- pip
+- Git
+
+### Install dependencies
+
+pip install -r requirements.txt
+
+---
+
+## ▶️ How to Use
+
+1. Download GloVe embeddings:
+https://nlp.stanford.edu/projects/glove/
+
+2. Place embeddings inside the `data files` folder.
+
+3. Run project scripts to generate adversarial examples.
+
+---
+
+## 📁 Project Structure
+
+adversarials → adversarial generation logic  
+gatherers → dataset loaders  
+models → language models  
+data files → embeddings and datasets  
+
+---
+
+## 🤝 Contributing
+
+1. Fork the repo  
+2. Create branch  
+3. Make changes  
+4. Push branch  
+5. Open Pull Request  
+
+# 📄 Original GSoC 2019 Project Report
 ### Google Summer of Code 2019
 
 By: Panagiotis Lantavos, Artistotle University of Thessaloniki
